@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karkas — сайты, веб-приложения, боты и автоматизация</title>
+  <meta name="description" content="Karkas — разработка сайтов и лендингов, веб-приложений, Telegram-ботов, AI-ассистентов и автоматизации под ключ. Дизайн, код, запуск и поддержка.">
+  <meta name="theme-color" content="#0B0C0E">
+  <link rel="canonical" href="https://karkas-dev.github.io/">
+  <meta property="og:title" content="Karkas — цифровые продукты под ключ">
+  <meta property="og:description" content="Сайты и лендинги, веб-приложения, Telegram-боты, AI-ассистенты, автоматизация и Reels — дизайн, код и запуск в одних руках.">
+  <meta property="og:url" content="https://karkas-dev.github.io/">
+  <meta property="og:image" content="https://karkas-dev.github.io/assets/img/hero.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner wrap">
+      <a class="logo" href="#top" aria-label="Karkas — на главную">
+        <span class="logo__mark" data-bind="initials">K</span>
+        <span class="logo__name" data-bind="name">Karkas</span>
+      </a>
+      <nav class="nav__links" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#work">Решения</a>
+        <a href="#process">Процесс</a>
+        <a href="#about">Обо мне</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--sm nav__cta" href="#contact">Связаться</a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#services">Услуги</a><a href="#work">Решения</a><a href="#process">Процесс</a><a href="#about">Обо мне</a><a href="#faq">FAQ</a><a href="#contact">Связаться</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="status reveal" id="status"><span class="status__dot"></span><span data-bind="availableText">Открыт к новым проектам</span></p>
+        <h1 class="hero__title">
+          <span class="line"><span class="reveal-up" data-bind="hero.before">Создаю</span></span>
+          <span class="line"><span class="reveal-up rotator" aria-live="polite"><span class="rotator__word">сайты и лендинги</span></span></span>
+          <span class="line line--muted"><span class="reveal-up" data-bind="hero.after">под задачи вашего бизнеса</span></span>
+        </h1>
+        <div class="hero__bottom">
+          <div class="hero__copy">
+            <p class="lead reveal" data-bind="hero.lead"></p>
+            <div class="hero__ctas reveal">
+              <a class="btn magnetic" href="#contact"><span data-bind="hero.ctaPrimary">Обсудить проект</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost" href="#work" data-bind="hero.ctaSecondary">Посмотреть решения</a>
+            </div>
+            <dl class="stats reveal" id="stats"></dl>
+          </div>
+          <figure class="hero__visual reveal">
+            <img src="assets/img/hero.webp" alt="Абстрактная композиция из модулей с тёплой подсветкой" width="1600" height="1067" fetchpriority="high">
+            <div class="term" aria-hidden="true">
+              <div class="term__bar"><i></i><i></i><i></i><span>~/karkas/new-project</span></div>
+              <pre class="term__body"><code id="term"></code><span class="caret"></span></pre>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK MARQUEE ============ -->
+    <div class="marquee" aria-label="Технологии">
+      <div class="marquee__track" id="stack"></div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="idx reveal">01 — Услуги</p>
+          <h2 class="reveal">Что я делаю<br><span class="muted">для вашего бизнеса</span></h2>
+          <p class="sec-head__note reveal">Берусь за задачи целиком: от идеи и прототипа до запуска и поддержки. Цены — ориентир, точная оценка после обсуждения задачи.</p>
+        </header>
+        <ol class="services" id="services-list"></ol>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section section--work" id="work">
+      <div class="wrap">
+        <header class="sec-head sec-head--row">
+          <div>
+            <p class="idx reveal">02 — Решения</p>
+            <h2 class="reveal">Типовые решения</h2>
+          </div>
+          <div class="filters reveal" role="tablist" aria-label="Фильтр решений">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+            <button class="chip" data-filter="web" role="tab" aria-selected="false">Веб</button>
+            <button class="chip" data-filter="auto" role="tab" aria-selected="false">Боты и автоматизация</button>
+            <button class="chip" data-filter="ai" role="tab" aria-selected="false">AI</button>
+            <button class="chip" data-filter="video" role="tab" aria-selected="false">Видео</button>
+          </div>
+        </header>
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="idx reveal">03 — Процесс</p>
+          <h2 class="reveal">Прозрачно<br><span class="muted">на каждом шаге</span></h2>
+        </header>
+        <div class="process-wrap">
+          <span class="process__line" aria-hidden="true"><span></span></span>
+          <ol class="process" id="process-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--about" id="about">
+      <div class="wrap about">
+        <div class="about__text">
+          <p class="idx reveal">04 — Обо мне</p>
+          <h2 class="reveal h2--sm" data-bind="about.title"></h2>
+          <div id="about-text"></div>
+          <p class="about__meta reveal"><span data-bind="role"></span> · <span data-bind="location"></span></p>
+        </div>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap faq-wrap">
+        <header class="sec-head">
+          <p class="idx reveal">05 — Вопросы</p>
+          <h2 class="reveal">Частые<br><span class="muted">вопросы</span></h2>
+        </header>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap contact__inner">
+        <div class="contact__lead">
+          <p class="idx reveal">06 — Контакты</p>
+          <h2 class="contact__title reveal" data-bind="contact.title"></h2>
+          <p class="lead reveal" data-bind="contact.text"></p>
+          <div class="contact__links reveal">
+            <a class="contact__email" id="tg-link" target="_blank" rel="noopener">
+              <span class="contact__email-label">Telegram — отвечу быстрее всего</span>
+              <span class="contact__email-value" id="tg-handle">@ne_dosyp</span>
+            </a>
+            <a class="contact__chan" id="gh-link" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+        <form class="form reveal" id="contact-form" novalidate>
+          <label class="field"><span>Как к вам обращаться</span><input name="name" required autocomplete="name" placeholder="Иван"></label>
+          <label class="field"><span>Контакт для ответа</span><input name="reply" required placeholder="Telegram или email"></label>
+          <fieldset class="field field--chips"><legend>Бюджет</legend>
+            <label><input type="radio" name="budget" value="до 50 000 ₽" checked><span>до 50 тыс.</span></label>
+            <label><input type="radio" name="budget" value="50–150 тыс. ₽"><span>50–150 тыс.</span></label>
+            <label><input type="radio" name="budget" value="150 тыс. ₽ +"><span>150 тыс. +</span></label>
+          </fieldset>
+          <label class="field"><span>Задача</span><textarea name="message" rows="4" required placeholder="Коротко: что нужно сделать и к какому сроку"></textarea></label>
+          <button class="btn btn--full magnetic" type="submit">Написать в Telegram<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form__note">Откроется Telegram с готовым сообщением — останется нажать «Отправить».</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year"></span> <span data-bind="name"></span></span>
+      <a href="#top" class="footer__top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <button class="modal__close" type="button" aria-label="Закрыть">✕</button>
+    <div id="modal-body"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Для отображения сайта включите JavaScript.</p></noscript>
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
